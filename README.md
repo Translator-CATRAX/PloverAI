@@ -1,3 +1,5 @@
+> PloverAI was the first prototype. The work continues in [PETREL](https://github.com/Translator-CATRAX/PETREL).
+
 <div align="center">
 
 <img src="frontend/public/favicon.svg" alt="PloverAI logo" width="96" />
